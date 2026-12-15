@@ -2,6 +2,8 @@ Mirai未来主题是一款现代化、全功与商业变现的全生态Tyoecho�
 
 相关内容请前往作者原文查看：[https://www.sukuy.com/mirai-theme](https://www.sukuy.com/mirai-theme)
 
+![Mirai未来主题展示](https://www.sukuy.com/usr/uploads/2026/04/103-1.avif "Mirai未来主题展示")
+
 ## 主题官网信息
 
 * ​**主题官网**​：[点击前往](https://www.miraisea.com)
