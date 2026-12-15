@@ -1,6 +1,6 @@
 Mirai未来主题是一款现代化、全功与商业变现的全生态Tyoecho主题模板​。主题深度整合**付费阅读、VIP 会员体系、前端用户中心、积分商城、推广返利、邀请码注册、第三方社交登录与全维度 SEO 优化**等核心模块。
 
-相关内容请前往作者原文查看：[https://www.sukuy.com/mirai-theme](https://www.sukuy.com/mirai-theme)
+**相关内容请前往作者原文查看：[https://www.sukuy.com/mirai-theme](https://www.sukuy.com/mirai-theme)**
 
 ![Mirai未来主题展示](https://www.sukuy.com/usr/uploads/2026/04/103-1.avif "Mirai未来主题展示")
 
