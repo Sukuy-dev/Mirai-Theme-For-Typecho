@@ -9,6 +9,7 @@ Mirai未来主题是一款现代化、全功与商业变现的全生态Tyoecho�
 > 提示：原官网[https://www.sukuy.com/mirai](https://www.sukuy.com/mirai)已更换为[https://www.miraisea.com](https://www.miraisea.com)
 
 * ​**在线演示**​：[https://mirai.sukuy.com](https://mirai.sukuy.com)
+* **作者博客**：[https://www.sukuy.com](https://www.sukuy.com)
 * ​**作者微信**​：Sakura1086
 * ​**作者 QQ**​：1461139506
 
